@@ -1,0 +1,19 @@
+Lógica del Negocio:[Nombre del proyecto]
+
+Descripción
+
+Flujo principal
+1. El usuario ingresa [dato]
+2. El sistema verifica si [condición]
+3. Si sí: [acción A]
+4. Si no: [acción B]
+
+Pseudocódigo
+si [condición]:
+	mostrar [resultado_A]
+si no:
+	mostrar [resultado_B]
+
+Simulación en Scratch
+Nombre del proyecto: [NombreNegocio]-logica
+Hecho por: Arianna Jibaja
