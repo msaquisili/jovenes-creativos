@@ -1,0 +1,21 @@
+Lógica del Negocio: Lumiére (Bisutería personalizada)
+
+Descripción
+
+Flujo principal
+1. El usuario ingresa la ciudad en la que quiere su pedido (Quito | Guayaquil)
+2. El sistema verifica si la respuesta del usuario es igual a "Quito" o "Guayaquil"
+3. Si sí: Se presenta el mensaje "Ciudad disponible" y se vuelve a preguntar "Deseas confirmar tu pedido?"
+	El sistema verifica que la respuesta del usuario sea "si" y presenta el mensaje "Pedido confirmado, gracias",
+	si la respuesta es "no" se presenta el mensaje "Entendido, pedido cancelado"
+4. Si no: Se presenta el mensaje "No se puede realizar el pedido"
+
+Pseudocódigo
+si [condición]:
+	mostrar [resultado_A]
+si no:
+	mostrar [resultado_B]
+
+Simulación en Scratch
+Nombre del proyecto: [NombreNegocio]-logica
+Hecho por: Astrid Quintana
